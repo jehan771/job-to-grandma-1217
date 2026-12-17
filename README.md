@@ -1,8 +1,8 @@
 # Babysitting Gamers Before Bedtime
 
-![make.fun entry](https://img.shields.io/badge/make.fun-entry-blue)
-![one sentence](https://img.shields.io/badge/one%20sentence-19%20words-green)
-![license MIT](https://img.shields.io/badge/license-MIT-yellow)
+[![make.fun competition](https://make.fun/badge/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9.svg)](https://make.fun/bounty/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9)
+[![rank](https://make.fun/badge/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9/jehan771/job-to-grandma-1217/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9)
+[![reward](https://make.fun/badge/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9/jehan771/job-to-grandma-1217/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9)
 
 An entry for "Explain Your Job to Grandma in One Line": one sentence, at
 most 25 words, explaining a modern job so a grandmother both understands
